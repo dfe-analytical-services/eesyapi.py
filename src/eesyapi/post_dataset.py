@@ -119,7 +119,7 @@ def post_dataset(
     if verbose:
         total_pages = response_json.get("paging", {}).get("totalPages", 1)
         print(f"Total number of pages: {total_pages}")
-        print(f"Total number of results: {len(df_results)}")
+        print(f"Total number of results at the end of page one: {len(df_results)}")
 
         
     
@@ -170,6 +170,9 @@ def post_dataset(
                     page_json = page_response.json()
                     warning_max_pages(page_json)
                     df_results.extend(page_json.get("results", []))
+                    if verbose:
+                        print(f"Downloaded page {p} of {total_pages}")
+                        print(f"Total number of results after page {p}: {len(df_results)}")
     
     if parse and df_results:
         return parse_api_dataset(
