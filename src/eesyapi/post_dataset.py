@@ -111,18 +111,22 @@ def post_dataset(
             f"\nHTTP connection error: {response.status_code}\n{response.text}"
         )
     
+
+    
     response_json = response.json()
+    df_results = response_json.get("results", [])
 
     if verbose:
         total_pages = response_json.get("paging", {}).get("totalPages", 1)
         print(f"Total number of pages: {total_pages}")
+        print(f"Total number of results: {len(df_results)}")
 
         
     
     warning_max_pages(response_json)
 
 
-    df_results = response_json.get("results", [])
+    
 
     if page is None and json_query is None:
         paging = response_json.get("paging", {})
