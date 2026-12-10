@@ -2,7 +2,7 @@
 name = "eesyapi"
 version = "0.1.0"
 description = "Python package for retrieving education data from the UK Department for Education's Explore Education Statistics public API"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 
 authors = [
     { name = "Yashaswini Dhanamjaya", email = "yashaswini7733@gmail.com" },
