@@ -241,13 +241,12 @@ class TestQueryDatasetPaging:
             TEST_DATASET,
             ees_environment="preprod",
             page_size=500,
-            page=1,
             method="POST",
             
         )
 
         
-        assert result.shape[0] >= 500
+        assert result.shape[0] > 2000
     
     
 
