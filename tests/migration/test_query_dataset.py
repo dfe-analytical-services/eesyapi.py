@@ -246,8 +246,8 @@ class TestQueryDatasetPaging:
             
         )
 
-        assert isinstance(result , result.shape[0] >= 500)
         
+        assert result.shape[0] >= 500
     
     
 
