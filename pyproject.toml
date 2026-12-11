@@ -7,7 +7,8 @@ requires-python = ">=3.10"
 authors = [
     { name = "Yashaswini Dhanamjaya", email = "yashaswini7733@gmail.com" },
     { name = "Jobe Ballentine", email = "Jobe.BALLENTINE@EDUCATION.GOV.UK" },
-    { name = "Rich Bielby", email = "Richard.BIELBY@education.gov.uk" }
+    { name = "Rich Bielby", email = "Richard.BIELBY@education.gov.uk" },
+    { name = "Nate Lawton", email = "Nathaniel.LAWTON@education.gov.uk" }
 ]
 
 dependencies = [

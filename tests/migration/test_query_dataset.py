@@ -233,6 +233,20 @@ class TestQueryDatasetPreprod:
         )
 
         assert isinstance(result, (pd.DataFrame, type(None)))
+
+class TestQueryDatasetPaging:
+
+    def test_returns_dataframe(self):
+        result = query_dataset(
+            TEST_DATASET,
+            ees_environment="preprod",
+            page_size=500,
+            method="POST",
+            
+        )
+
+        
+        assert result.shape[0] > 2000
     
     
 
